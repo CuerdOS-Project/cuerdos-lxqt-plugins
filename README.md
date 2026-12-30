@@ -38,8 +38,3 @@ Si tenías `docklike`, se sustituye por Docky.
 ## Desinstalar
 
     ./install.sh uninstall
-
-## Pendiente de confirmar
-
-- Que Docky marque como activas todas las aplicaciones (se vio con qterminal y mpc-qt).
-- Que cerrar una ventana desde Docky funcione con qterminal.
