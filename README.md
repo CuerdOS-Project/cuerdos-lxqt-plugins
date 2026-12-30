@@ -1,4 +1,4 @@
-# CuerdOS LXQt Widgets
+# CuerdOS LXQt Plugins
 
 - **docky**: barra de tareas de iconos con anclados y vista previa de ventanas.
 - **lxqt-mixer**: mezclador de volumen.
