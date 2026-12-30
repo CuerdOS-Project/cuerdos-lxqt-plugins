@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=LXQtPanel/Plugin
+Name=Media Player
+Comment=Control music and video players (MPRIS)
+Name[es]=Reproductor multimedia
+Name[pt]=Reprodutor multimídia
+Comment[es]=Controla reproductores de música y vídeo (MPRIS)
+Comment[pt]=Controla players de música e vídeo (MPRIS)
+Name[ca]=Reproductor multimèdia
+Comment[ca]=Controla reproductors de música i vídeo (MPRIS)
+Name[ja]=メディアプレーヤー
+Comment[ja]=音楽・動画プレーヤーを操作（MPRIS）
+Name[ko]=미디어 플레이어
+Comment[ko]=음악 및 동영상 플레이어 제어(MPRIS)
+Icon=multimedia-player

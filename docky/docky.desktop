@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=LXQtPanel/Plugin
+Name=Docky
+Comment=Icon-only taskbar with pinned applications
+Comment[es]=Barra de tareas de iconos con aplicaciones ancladas
+Comment[pt]=Barra de tarefas de ícones com aplicativos fixados
+Comment[ca]=Barra de tasques d'icones amb aplicacions fixades
+Comment[ja]=アプリケーションをピン留めできるアイコン型タスクバー
+Comment[ko]=응용 프로그램을 고정할 수 있는 아이콘 작업 표시줄
+Icon=preferences-system-windows

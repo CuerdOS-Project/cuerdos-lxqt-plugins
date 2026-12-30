@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=LXQtPanel/Plugin
+Name=LXQt Mixer
+Comment=Audio mixer for PipeWire, PulseAudio and ALSA
+Name[es]=Mezclador LXQt
+Name[pt]=Mixer do LXQt
+Comment[es]=Mezclador de audio para PipeWire, PulseAudio y ALSA
+Comment[pt]=Mixer de áudio para PipeWire, PulseAudio e ALSA
+Name[ca]=Mesclador LXQt
+Comment[ca]=Mesclador d'àudio per a PipeWire, PulseAudio i ALSA
+Name[ja]=LXQt ミキサー
+Comment[ja]=PipeWire、PulseAudio、ALSA 対応のオーディオミキサー
+Name[ko]=LXQt 믹서
+Comment[ko]=PipeWire, PulseAudio, ALSA용 오디오 믹서
+Icon=audio-volume-high
